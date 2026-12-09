@@ -4,65 +4,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Valhalla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style/stylez.css">
 </head>
 
 <body>
     <header id="home">
-        <h1>Valhalla</h1>
-        <nav>
-            <li><a href="">Inicio</a></li>
-            <li><a href="">Nosotros</a></li>
-            <li><a href="">Servicios</a></li>
-            <li><a href="">Preguntas</a></li>
-            <li><a href="">Testimonios</a></li>
-            <li><a href="">Precios</a></li>
-        </nav>
+        <div class="navegacion">
+            <h1>Valhalla</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#faq">Preguntas</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
     <main>
         <section id="hero">
             <div class="hero">
                 <h1>Soluciones inteligentes para hacer crecer <span>tu negocio en
                         línea</span></h1>
-                <p>uditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+                <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
                     ayudamos a lanzar software confiable.</p>
                 <form action="">
-                    <input type="email">
+                    <input type="email" value="example@gmail.com">
                     <button>Suscribirme</button>
                 </form>
             </div>
         </section>
         <section id="about">
             <div class="about">
-                <h2>Acompañamos a equipos en toda Latinoamérica</h2>
-                <p>tartups, agencias y áreas de TI confían en nosotros para mantener su software sano
-                    mientras crecen.</p>
-                <ul>
-                    <li><strong>Publicación</strong> Planea, revisa y publica cada versión con controles de calidad
-                        automáticos.</li>
-                    <li><strong>Analítica: </strong> Mide el rendimiento de tu aplicación y recibe reportes fáciles de
-                        entender.</li>
-                    <li><strong>Acompañamiento: </strong> Un auditor asignado resuelve tus dudas y revisa contigo cada
-                        hallazgo.</li>
-                </ul>
+                <div class="about-info">
+                    <span>Sobre Nosotros</span>
+                    <h2>El mejor lugar para auditar tu software</h2>
+                    <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                        vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                        concretos para corregir.</p>
+                    <button><a href="#services">Conoce más →</a></button>
+
+                </div>
+                <div class="imagen">
+                    <img src="/img/desarrollador.jpg" alt="Imagen de una persona al frente de un computador">
+                </div>
+            </div>
+        </section>
+        <section id="services">
+            <div class="services">
+                <div class="service-info">
+                    <span>Servicios</span>
+                    <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+                    <p>tartups, agencias y áreas de TI confían en nosotros para mantener su software sano
+                        mientras crecen.</p>
+
+                </div>
+                <div class="lista-servicios">
+                    <div class="publicacion">
+                        <h3>Publicación</h3>
+                        <p>Planea, revisa y publica cada versión con controles de calidad
+                            automáticos.</p>
+                    </div>
+                    <div class="analitica">
+                        <h3>Analítica</h3>
+                        <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de
+                            entender.</p>
+                    </div>
+                    <div class="acompanamiento">
+                        <h3>Acompañamiento</h3>
+                        <p>Un auditor asignado resuelve tus dudas y revisa contigo cada
+                            hallazgo.</p>
+                    </div>
+                </div>
             </div>
         </section>
         <section id="faq">
             <div class="faq">
                 <div class="preguntas">
-                    <ul>
-                        <li>¿Cómo me registro en el servicio?</li>
-                        <li>¿Qué debo preparar antes de empezar? </li>
-                        <li>¿Mi empresa necesita un equipo técnico propio?</li>
-                    </ul>
+                    <div class="pregunta">
+                        <p>¿Cómo me registro en el servicio?</p>
+                        <button><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                            </svg>
+
+                        </button>
+                    </div>
+                    <div class="pregunta">
+                        <p>¿Qué debo preparar antes de empezar? </p>
+                        <button><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                            </svg>
+
+                        </button>
+                    </div>
+                    <div class="pregunta">
+                        <p>¿Mi empresa necesita un equipo técnico propio?</p>
+                        <button><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                            </svg>
+
+                        </button>
+                    </div>
                 </div>
                 <div class="boletin">
                     <h2>¿Cómo podemos ayudarte?</h2>
                     <p>Suscríbete a nuestro boletín y recibe novedades
                         sobre seguridad y buenas prácticas.</p>
                     <form action="">
-                        <input type="email">
+                        <input type="email" value="example@gmail.com">
                         <button>Suscribirme</button>
                     </form>
                 </div>
@@ -70,30 +128,77 @@
         </section>
         <section id="testimonials">
             <div class="testimonios">
-                <h3>Lo que dicen nuestros clientes</h3>
-                <ul>
-                    <li><strong>Amelia Ortiz,</strong>Gerente general : "Encontraron en una semana problemas que
-                        llevábamos meses sin ver. El reporte fue clarísimo." </li>
-                    <li><strong>Jacobo Restrepo,</strong>CTO: "Su revisión nos ayudó a lanzar la nueva versión sin
+                <span>Testimonios</span>
+                <div class="testimonios_2">
+                    <h3>Lo que dicen nuestros clientes</h3>
+                    <div class="butones">
+                        <button class="atras"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
+                            </svg>
+                        </button>
+                        <button class="siguiente"><svg xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="clientes">
+                <div class="cliente">
+                    <div class="informacion">
+                        <img src="/img/perfil-1.jpg" alt="perfil de amelia">
+                        <div>
+                            <h4>Amelia Ortiz</h4>
+                            <span>Gerente general</span>
+                        </div>
+                    </div>
+                    <p>"Encontraron en una semana problemas que
+                        llevábamos meses sin ver. El reporte fue clarísimo."</p>
+                </div>
+                <div class="cliente">
+                    <div class="informacion">
+                        <img src="/img/fotografia-profesional-1.jpg" alt="">
+                        <div>
+                            <h4>Jacobo Restrepo</h4>
+                            <span>CTO</span>
+                        </div>
+                    </div>
+                    <p>"Su revisión nos ayudó a lanzar la nueva versión sin
                         incidentes.
-                        Ahora auditamos cada trimestre."</li>
-                    <li><strong>Mariana Quintero,</strong>Líder de producto : "Por fin un reporte técnico que todo el
+                        Ahora auditamos cada trimestre."</p>
+                </div>
+                <div class="cliente">
+                    <div class="informacion">
+                        <img src="/img/images.jpeg" alt="">
+                        <div>
+                            <h4>Mariana Quintero</h4>
+                            <span>Líder de producto </span>
+                        </div>
+                    </div>
+                    <p>"Por fin un reporte técnico que todo el
                         equipo
-                        entiende. Las prioridades quedaron claras desde el día uno."</li>
-                </ul>
+                        entiende. Las prioridades quedaron claras desde el día uno."</p>
+                </div>
             </div>
         </section>
     </main>
     <footer>
-        <p>© 2026 Valhalla. Todos los derechos reservados.</p>
-        <div class="enlaces">
-            <nav>
-                <li><a href="#about">Nosotros</a></li>
-                <li><a href="#hero"></a>Servicios</li>
-                <li><a href="#testimonials"></a>Servicios</li>
-            </nav>
+        <div class="footer">
+            <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+            <div class="enlaces">
+                <nav>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#hero">Servicios</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                </nav>
+            </div>
+            <button><a href="#home">Volver arriba ↑</a></button>
         </div>
-        <button ><a href="#home">Volver arriba ↑</a></button>
+
     </footer>
 </body>
 
